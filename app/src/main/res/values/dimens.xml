@@ -1,0 +1,5 @@
+<resources>
+    <dimen name="activity_vertical_margin">20dp</dimen>
+    <dimen name="activity_horizontal_margin">20dp</dimen>
+    <dimen name="bottom_bar_height">120dp</dimen> <!-- tinggi area bawah (sesuaikan) -->
+</resources>
